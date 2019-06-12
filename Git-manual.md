@@ -1,1 +1,0 @@
-Git manual 정리
