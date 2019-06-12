@@ -1,0 +1,6 @@
+# git revert
+git 작업 중 현재의 에러가 발생했거나 어떠한 이유로 과거의 커밋으로 돌아가고 싶을때,
+SourceTree에서 <u>돌아가고 싶은 커밋에서 <b>마우스 우클릭</b></u> 후 <b>커밋 되돌리기</b> 를 클릭하면 해당 커밋으로 되돌아간다.
+<img src="https://lh3.googleusercontent.com/AUtRfKnIHjZEkyhXSyLRFZXPfEicn2wnHahYUHn1HDM0mNnXLL7F7Lo5qsQO-gIfkt7U7QKSqD6xFQ8Olkjlt1jSI1InkRRI7lW6oI84h54_pqg3SLrEdINfx2br0y3mePMuBIPQEwUiqmCmZajGQCA4dLjyPdPyUz4rU4m49rPWnLtMUgTvaS4hB8H_FXdzw7UyCQlDJCfSK0t4vHvd50Ms8wWlpceMMBD64qnk6SmiJuwI88RnGdMyte5GwwLyOB6Rxom5LFtVG9PjdxrvVYbkOc71_JtMdBi4zr7ICyEGAVdi715k64bRbxUEM6HKd56jpew-7g7tc_7O0CcTVWdwqM5zlIpcD6DxCp99oGtbip3TAF_zCDIAXnKWJLqdBBGjPXlqjYnlYtUgRIv3W_2sXZHZDIGJ9u4I0MUh4EtynX_34wJWOZKeffOv3NGy8bNCa7Uy71tIO5ZS_-XxhndhT358csUEE-3tzHX-vtLHJq9yxkoLKRYKp5ekjPDTsSe1igunE8qOLugXwDDIexUxYxDto65jASv7BpTV6xb8iu1TJoz5F19LTXDX8VF454Nu2OePpcSuKUVDVnC1n0eO79l2a9zP6rue55lwWGFoWCx1mp5iThkWUWy45ZRbpAbzAyIAxmGMszu3zabbTWF9dg2bBsBZ=w800-h304-no" />
+
+정확한 원리는 되돌아간다기 보다는 현재의 커밋 노드의 뒤에 과거의 커밋 노드를 다시 연결함으로써 사실상 해당 수정내용을 현재의 프로젝트에 뒤집어씌우는 (Overwrite)하는 기능으로 생각되어진다. (학습 필요)
